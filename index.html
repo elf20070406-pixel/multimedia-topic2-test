@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Topic 2, Section 1: Multimedia Noise and Degradation</title>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.65;
+      max-width: 920px;
+      margin: 40px auto;
+      padding: 0 20px;
+      color: #222;
+      background-color: #fff;
+    }
+    h1, h2 {
+      color: #111;
+      border-bottom: 1px solid #e5e5e5;
+      padding-bottom: 6px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 18px 0;
+    }
+    th, td {
+      border: 1px solid #ccc;
+      padding: 10px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background-color: #f4f4f4;
+    }
+    figure {
+      margin: 18px 0;
+      padding: 12px;
+      border: 1px solid #ddd;
+      background-color: #fafafa;
+    }
+    figure img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 0 auto 10px auto;
+    }
+    figcaption {
+      font-size: 0.92rem;
+      color: #444;
+    }
+    .zh-image-note {
+      background-color: #fff8e6;
+      border-left: 4px solid #f0ad4e;
+      padding: 12px 16px;
+      margin: 18px 0;
+      color: #4a3500;
+      font-size: 0.95rem;
+    }
+    ol, ul {
+      padding-left: 22px;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Topic 2, Section 1: Multimedia Noise and Degradation</h1>
+    <p>Here is a research and drafting guide in English for Topic 2, Section 1: Multimedia Noise and Degradation. You can use these verified technical points and candidate references to build your draft, then verify every link and detail directly before publishing.</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>1. Core Concepts: Degradation vs. Noise</h2>
+      <ul>
+        <li><strong>Multimedia Degradation</strong> refers broadly to any loss of signal fidelity or perceptual quality between the original scene/sound and the observed media. It includes random noise as well as structured or deterministic distortions such as optical/motion blur and compression artifacts (e.g., blocking or ringing).</li>
+        <li><strong>Noise</strong> is unwanted random variation superimposed on a signal. In imaging, common noise types include <strong>Gaussian noise</strong> (often associated with sensor/amplifier fluctuations, especially under low-light conditions), <strong>impulse / salt-and-pepper noise</strong> (isolated extreme pixel spikes from sensor/digitization faults or transmission errors), and <strong>sensor noise</strong> (such as photon shot noise and readout/thermal noise in image sensors). In audio, noise appears as unwanted acoustic background or electronic interference mixed with the target signal.</li>
+        <li><strong>Acquisition vs. Transmission/Storage:</strong>
+          <ul>
+            <li><strong>Acquisition stage:</strong> Low illumination, sensor shot/read/thermal noise, lens defocus or motion blur, and background acoustic noise or microphone interference.</li>
+            <li><strong>Transmission and storage stage:</strong> Channel disturbances, packet loss, and lossy compression that introduce artifacts such as blockiness, blurring, or residual/musical noise when frequency bins are aggressively attenuated.</li>
+          </ul>
+        </li>
+      </ul>
+
+      <!-- 【圖片放置處 1：將你的概念／流程圖檔存到儲存庫（例如 images/degradation-stages.png），並將下方 src 改成實際檔名。】 -->
+      <figure>
+        <img src="images/degradation-stages.png" alt="Acquisition vs. Transmission and Storage Degradation Diagram">
+        <figcaption><strong>【圖片放置處 1 — 概念／流程圖】</strong> 建議放置「擷取階段」與「傳輸／儲存階段」劣化流程圖；請將圖檔上傳至 GitHub 並註明參考或使用的素材來源。</figcaption>
+      </figure>
+    </section>
+
+    <section>
+      <h2>2. Draft Comparison Table (Degradation &amp; Noise Types)</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Type</th>
+            <th>Stage / Origin</th>
+            <th>Key Characteristics &amp; Effects</th>
+            <th>Reference Lead</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Gaussian Noise</td>
+            <td>Acquisition / sensor &amp; amplifier</td>
+            <td>Random intensity fluctuations; prominent in low-light imaging; can smooth fine details if averaged naively</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td>Impulse (Salt-and-Pepper) Noise</td>
+            <td>Acquisition / digitization or transmission</td>
+            <td>Sparse extreme dark or bright pixels or spikes caused by hardware/timing/channel errors</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td>Sensor Noise (Shot &amp; Read Noise)</td>
+            <td>Acquisition / image sensor &amp; readout</td>
+            <td>Photon arrival statistics (shot noise) and circuit/readout/thermal noise in CMOS/imaging pipelines</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td>Audio Noise</td>
+            <td>Acquisition &amp; transmission</td>
+            <td>Additive background/acoustic noise or residual "musical noise" from spectral processing</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td>Blur &amp; Compression Artifacts</td>
+            <td>Acquisition optics / lossy coding &amp; transmission</td>
+            <td>Edge softening, blocking, or ringing in block-based/compressed media</td>
+            <td></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <!-- 【圖片放置處 2：將剛生成的「雜訊與劣化視覺對比圖」存檔並上傳到 GitHub（例如 images/noise-comparison.jpg），再確認 src 路徑與檔名一致。】 -->
+      <figure>
+        <img src="images/noise-comparison.jpg" alt="Multimedia Noise and Degradation Visual Comparison Chart">
+        <figcaption><strong>【圖片放置處 2 — 視覺對比圖】</strong> 雜訊與劣化視覺對照圖（含 Gaussian noise、Impulse noise、Sensor noise、Blur 與 Compression artifacts）；請上傳圖檔至對應路徑並註明來源與自製/改作說明。</figcaption>
+      </figure>
+    </section>
+
+    <section>
+      <h2>3. Candidate Credible Sources to Inspect &amp; Annotate</h2>
+      <p>Remember to open each source yourself, verify that the URL/DOI works, and write your own annotation explaining what concept it supports and why a learner should open it (including at least one scholarly/technical source):</p>
+      <ol>
+        <li>Noise Reduction Techniques and Scaling Effects towards Photon Counting CMOS Image Sensors &mdash; MDPI Sensors (2016), available at <a href="https://www.mdpi.com/1424-8220/16/4/514" target="_blank" rel="noopener noreferrer">https://www.mdpi.com/1424-8220/16/4/514</a>. Useful for explaining sensor-level readout, thermal, and shot noise in image acquisition.</li>
+        <li>Comparison of Blocking and Blurring Metrics for Video Compression &mdash; ResearchGate record at <a href="https://www.researchgate.net/publication/4137015_Comparison_of_blocking_and_blurring_metrics_for_video_compression" target="_blank" rel="noopener noreferrer">https://www.researchgate.net/publication/4137015_Comparison_of_blocking_and_blurring_metrics_for_video_compression</a>. Useful for contrasting compression-induced blocking and blur with random noise.</li>
+        <li>Combined Spectral Subtraction and Wiener Filter (D. Berkani, ISCCSP / EURASIP) &mdash; <a href="https://www.eurasip.org/Proceedings/Ext/ISCCSP2006/defevent/papers/cr1078.pdf" target="_blank" rel="noopener noreferrer">https://www.eurasip.org/Proceedings/Ext/ISCCSP2006/defevent/papers/cr1078.pdf</a>. Useful for audio noise concepts, additive background noise, and "musical noise" artifacts.</li>
+        <li>Quantum Fourier Transform&ndash;Based Denoising: Unitary Filtering for ... (arXiv preprint 2509.04851) &mdash; <a href="https://arxiv.org/pdf/2509.04851" target="_blank" rel="noopener noreferrer">https://arxiv.org/pdf/2509.04851</a>. Useful as a technical reference reviewing classical Wiener filtering and spectral subtraction alongside frequency-domain noise behavior.</li>
+        <li>Filtering Techniques Eliminate Gaussian Image Noise &mdash; Vision Systems Design (May 7, 2020), <a href="https://www.vision-systems.com/home/article/14174546/filtering-techniques-eliminate-gaussian-image-noise" target="_blank" rel="noopener noreferrer">https://www.vision-systems.com/home/article/14174546/filtering-techniques-eliminate-gaussian-image-noise</a>. Useful for an accessible overview of low-light Gaussian noise and spatial smoothing trade-offs.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>4. Quick Drafting Checklist for Tomorrow</h2>
+      <ul>
+        <li>Write ~400&ndash;600 words total (including a ~100&ndash;150 word reflection covering a key takeaway, one misconception/limitation, and one verified claim with its source).</li>
+        <li>Sketch a student-created diagram (e.g., an acquisition-vs-transmission degradation diagram) and credit any base/reference materials.</li>
+        <li>Add at least two real-world applications with citations and at least two contextual in-text links to teammates' pages (such as Traditional Image Denoising or Audio Noise Reduction) explaining how the concepts connect.</li>
+        <li>Add an AI and Source Use note stating how AI helped you organize or refine your draft and confirming your source verification.</li>
+      </ul>
+
+      <!-- 【圖片放置處 3：若有手繪草稿或補充圖表想測試顯示，可存檔上傳後將下方 div 改為 <figure><img src="..." alt="..."><figcaption>...</figcaption></figure>。】 -->
+      <div class="zh-image-note">
+        <strong>【圖片放置處 3 — 草稿／補充圖表測試區】</strong><br>
+        若你在整理架構或自製圖時有草稿圖片想先測試上傳與顯示，可在此處加入圖片或說明；正式定稿時請依頁面結構調整位置並確保所有圖檔路徑有效。
+      </div>
+    </section>
+  </main>
+</body>
+</html>
